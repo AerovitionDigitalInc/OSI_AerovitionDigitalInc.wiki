@@ -1,5 +1,5 @@
-**__** Welcome to the Aerovition Digital Inc., Public Repository.**__**
+ Welcome to the Aerovition Digital Inc., Public Repository.
 
- **__**OSI_AerovitionDigitalInc **__**
+                OSI_AerovitionDigitalInc 
 
-          **__**wiki!**__**
+                         wiki!
